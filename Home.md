@@ -14,5 +14,6 @@ xfab consist of several modules:
 * structure 
 
 The code relies on a few other Python packages
-* numpy
-* PyCifRW (structure module)
+* [numpy](https://numpy.org)
+* [PyCifRW](https://pypi.org/project/PyCifRW/) 
+
